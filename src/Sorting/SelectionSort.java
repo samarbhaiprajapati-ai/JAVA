@@ -1,5 +1,7 @@
 package Sorting;
 
+import java.util.Arrays;
+
 public class SelectionSort {
 
     static void Selection_Sort(int[] arr)
@@ -13,6 +15,7 @@ public class SelectionSort {
             arr[i] = arr[min];
             arr[min] = t;
         }
+
     }
 
     static void main(String[] args) {
